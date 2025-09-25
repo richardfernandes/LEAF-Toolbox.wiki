@@ -4,10 +4,10 @@ Canada Centre for Remote Sensing,
 Government of Canada 
 
 ==Select One Method To Run LEAF==
-#[[Earth Engine with Graphical Interface | https://code.earthengine.google.com/715441016b2c6a295ff6a8f13be3af46]] 
-#[[As a Chrome Browser App |  https://ee-modis250.projects.earthengine.app/view/leaf-toolbox-sl2p]]
-#[[Python using Jupyter Notebook |  https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-Python/production]]
-#[[Python Large Area Mosaic Products | https://github.com/fqqlsun/LEAF_production]]
+#[[Google Earth Engine Code Editor | https://code.earthengine.google.com/715441016b2c6a295ff6a8f13be3af46]] 
+#[[Google Chrome Browser App |  https://ee-modis250.projects.earthengine.app/view/leaf-toolbox-sl2p]]
+#[[Python Daily Products |  https://github.com/rfernand387/LEAF-Toolbox/tree/master/Source-Python/production]]
+#[[Python Mosaic Products | https://github.com/fqqlsun/LEAF_production]]
 ==Abstract==
 
 The LEAF-Toolbox is a Google Earth Engine application that produces Level 2 Vegetation Biophysical Products with associated uncertainty estimates from analysis ready medium (20m-30m) resolution satellite imagery. 
