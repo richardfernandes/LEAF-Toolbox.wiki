@@ -21,4 +21,4 @@
 
 [Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v1.1.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf) 
 
-[Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v2.0.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V2.0.pdf) 
+[Weiss, M. and Baret, F. 2020.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v2.0.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V2.0.pdf) 
