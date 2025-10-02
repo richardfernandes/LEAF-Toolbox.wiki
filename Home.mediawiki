@@ -33,7 +33,7 @@ Regression algorithms are applied to produce estimates of biophysical parameter 
 Two algorithms are available:
 
 #Simplified Level 2 Prototype Processor Version 0 (SL2PV0) - A land cover independent algorithm defined in [[Weiss and Baret (2020) | https://step.esa.int/docs/extra/ATBD_S2ToolBox_V2.0.pdf]].
-#Simpliifed Level 2 Prototype Processor Version 1 (SL2PV1) - A land cover dependent algorithm defined in [[Fernandes et al. (2024) |https://doi.org/10.1016/j.rse.2024.114060]].
+#Simplified Level 2 Prototype Processor Version 1 (SL2PV1) - A land cover dependent algorithm defined in [[Fernandes et al. (2024) |https://doi.org/10.1016/j.rse.2024.114060]].
 
 
 Both SL2PV0 and SL2PV1 rely on land cover maps to mask water and, for SL2PV1, choose an appropriate regression solution.  Default land cover consists of the North American Land Cover 2015 and 2020 (30m) from the North American Land Cover Monitoring System and the Dynamic Land Cover Map for 2015 (100m) from Copernicus Global Land Service outside North America.
