@@ -4,10 +4,10 @@
 
 [Buchhorn, M. ; Smets, B. ; Bertels, L. ; Lesiv, M. ; Tsendbazar, N. - E. ; Herold, M. ; Fritz, S. Copernicus Global Land Service: Land Cover 100m: epoch 2015: Globe. Dataset of the global component of the Copernicus Land Monitoring Service 2019. DOI 10.5281/zenodo.3243509](https://www.google.com/url?client=internal-element-cse&cx=005326727925058575645:u2hfjb_gpuk&q=https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_Landcover_100m_Proba-V_Global&sa=U&ved=2ahUKEwjSx7mJgc3qAhVWoHIEHXg1DHUQFjAAegQIABAB&usg=AOvVaw1NOlrwgw5yHJT2EhVAh8tG)
 
-[Djamai, N.; Fernandes, R.; Weiss, M.; McNairn, H.; Goïta, K. Validation of the Sentinel Simplified Level 2 Product Prototype Processor (SL2P) for mapping cropland biophysical variables using Sentinel-2/MSI and Landsat-8/OLI data. Remote Sens. Environ. 2019, 225, 416–430.](https://www.researchgate.net/profile/Najib_Djamai/publication/332118786_Validation_of_the_Sentinel_Simplified_Level_2_Product_Prototype_Processor_SL2P_for_mapping_cropland_biophysical_variables_using_Sentinel-2MSI_and_Landsat-8OLI_data/links/5ca2126192851cf0aea5e156/Validation-of-the-Sentinel-Simplified-Level-2-Product-Prototype-Processor-SL2P-for-mapping-cropland-biophysical-variables-using-Sentinel-2-MSI-and-Landsat-8-OLI-data.pdf)
+[Djamai, N.; Fernandes, R.; Weiss, M.; McNairn, H.; Goïta, K., (2019).  Validation of the Sentinel Simplified Level 2 Product Prototype Processor (SL2P) for mapping cropland biophysical variables using Sentinel-2/MSI and Landsat-8/OLI data. Remote Sens. Environ, 225, 416–430.](https://www.researchgate.net/profile/Najib_Djamai/publication/332118786_Validation_of_the_Sentinel_Simplified_Level_2_Product_Prototype_Processor_SL2P_for_mapping_cropland_biophysical_variables_using_Sentinel-2MSI_and_Landsat-8OLI_data/links/5ca2126192851cf0aea5e156/Validation-of-the-Sentinel-Simplified-Level-2-Product-Prototype-Processor-SL2P-for-mapping-cropland-biophysical-variables-using-Sentinel-2-MSI-and-Landsat-8-OLI-data.pdf)
 
 
-
+[Djamai, N., Fernandes, R., Sun, L., Hong, G., Brown, L., Morris, H., & Dash, J. (2025). On the consistency and stability of vegetation biophysical variables retrievals from Landsat-8/9 and Sentinel-2. ISPRS Journal of Photogrammetry and Remote Sensing, 224, 329–347.](https://doi.org/10.1016/j.isprsjprs.2025.04.006)
 
 [Fernandes, Ri.  2019a.  LEAF Toolbox User Requirements.  Geomatics Canada, Open File xx, DOI, xx](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20User%20Requirements.docx)
 
@@ -17,7 +17,6 @@
 
 [Fernandes, R. et al. 2023.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests](https://doi.org/10.1016/j.rse.2023.113600)
 
-[Fernandes, Richard.  2023.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests](https://doi.org/10.1016/j.rse.2024.114060)
 [Canada Centre for Remote Sensing (CCRS) et al., 2020.  2015 Land Cover of North America at 30 meters.  ](http://www.cec.org/north-american-environmental-atlas/land-cover-30m-2015-landsat-and-rapideye/)
 
 [Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v1.1.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf) 
