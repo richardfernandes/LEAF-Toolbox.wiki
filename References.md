@@ -1,4 +1,4 @@
-[Brown, L., Otogu, B. Dash, J., 2019.  Estimating Forest Leaf Area Index and Canopy Chlorophyll Content with Sentinel-2: An Evaluation of Two Hybrid Retrieval Algorithms.  Remote Sensing]( https://www.mdpi.com/2072-4292/11/15/1752/htm)
+[Brown, L. A., Ogutu, B. O., & Dash, J. (2019). Estimating Forest Leaf Area Index and Canopy Chlorophyll Content with Sentinel-2: An Evaluation of Two Hybrid Retrieval Algorithms. Remote Sensing, 11(15), 1752. https://doi.org/10.3390/rs11151752]( https://www.mdpi.com/2072-4292/11/15/1752/htm)
 
 [Brown, L., Fernandes, R., Djamai, N., Meier, C., Gobron, N., Morris, H., Canisius, F., Bai, G., Lerebourg, C., Lanconelli, C., Clerici, M., Dash, J., 2021.  Validation of baseline and modified Sentinel-2 Level 2 Prototype Processor leaf area index retrievals over the United States, ISPRS Journal of Photogrammetry and Remote Sensing, 175, doi: 10.1016/j.isprsjprs.2021.02.020.](https://www.sciencedirect.com/science/article/pii/S0924271621000617)
 
