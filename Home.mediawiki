@@ -42,5 +42,5 @@ Both SL2PV0 and SL2PV1 rely on land cover maps to mask water and, for SL2PV1, ch
 LEAF is open source software originally released under the Government of Canada's [[Open Government License| https://open.canada.ca/en/open-government-licence-canada]]
 
 
-Fernandes, R. et al., 2021, "LEAF Toolbox", Canada Centre for Remote Sensing, https://github.com/rfernand387/LEAF-Toolbox/wiki, DOI: 10.5281/zenodo.4321298.
+Fernandes, R. et al., 2021, "LEAF Toolbox", Canada Centre for Remote Sensing, https://github.com/richardfernandes/LEAF-Toolbox, DOI: 10.5281/zenodo.4321298.
  
