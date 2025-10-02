@@ -9,15 +9,17 @@
 
 
 
-[Fernandes, Richard.  2019a.  LEAF Toolbox User Requirements.  Geomatics Canada, Open File xx, DOI, xx](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20User%20Requirements.docx)
+[Fernandes, Ri.  2019a.  LEAF Toolbox User Requirements.  Geomatics Canada, Open File xx, DOI, xx](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20User%20Requirements.docx)
 
-[Fernandes, Richard.  2019b.  LEAF Toolbox Cloud Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Cloud%20Service%20System%20Design.docx)
+[Fernandes, R., 2019b.  LEAF Toolbox Cloud Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Cloud%20Service%20System%20Design.docx)
 
-[Fernandes, Richard.  2019c.  LEAF Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20System%20Design.docx)
+[Fernandes, R. 2019c.  LEAF Service System Design.  Geomatics Canada, Open File xx.](https://github.com/rfernand387/LEAF-Toolbox/blob/master/Documents/System%20Design/LEAF%20Service%20System%20Design.docx)
 
-[Fernandes, Richard.  2023.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests](https://www.sciencedirect.com/science/article/pii/S0034425723001517?via%3Dihub)
+[Fernandes, R. et al. 2023.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests](https://doi.org/10.1016/j.rse.2023.113600)
 
+[Fernandes, Richard.  2023.  Validation of the Simplified Level 2 Prototype Processor Sentinel 2 Fraction of Canopy Cover, Fraction of Absorbed Photosynthetically Active Radiation and Leaf Area Index Products over North American Forests](https://doi.org/10.1016/j.rse.2024.114060)
 [Canada Centre for Remote Sensing (CCRS) et al., 2020.  2015 Land Cover of North America at 30 meters.  ](http://www.cec.org/north-american-environmental-atlas/land-cover-30m-2015-landsat-and-rapideye/)
 
 [Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v1.1.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V1.1.pdf) 
 
+[Weiss, M. and Baret, F. 2016.  S2ToolBox Level 2 products: LAI, FAPAR, FCOVER, v2.0.](https://step.esa.int/docs/extra/ATBD_S2ToolBox_L2B_V2.0.pdf) 
