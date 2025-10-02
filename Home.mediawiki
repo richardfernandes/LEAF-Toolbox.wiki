@@ -25,11 +25,17 @@ The products include:
 #Directional Area Scattering Factor and Land Cover.
 
 
-The input data currently includes Google Earth Engine (GEE) Collections for Landsat 7 Enhanced Thematic Mapper, Landsat 8 and Landsat 9 Operational Line Imagers, Sentinel 2A and 2B Multispectral Instrument, and NASA Harmonized Landsat surface reflectance   Land cover consists of the North American Land Cover 2015 and 2020 (30m) from the North American Land Cover Monitoring System and the Dynamic Land Cover Map for 2015 (100m) from Copernicus Global Land Service outside North America.
+The input data currently includes Google Earth Engine (GEE) Collections for Landsat 7 Enhanced Thematic Mapper, Landsat 8 and Landsat 9 Operational Line Imagers, Sentinel 2A and 2B Multispectral Instrument, and NASA Harmonized Landsat surface reflectance.
 
 
 Regression algorithms are applied to produce estimates of biophysical parameter maps given data from the selected collection together with land cover .  Individual products or composites of either inputs or outputs can be visualized or exported to a Google Drive.  Both the regression algorithms and region of interest can be modified by the user prior to execution of the Toolbox.
 
+Two algorithms are available:
+
+#Simplified Level 2 Prototype Processor Version 0 (SL2PV0) - A land cover independent algorithm defined in Weiss and Baret (2020).
+#Simpliifed Level 2 Prototype Processor Version 1 (SL2PV1) - A land cover dependent algorithm defined in Fernandes et al. (2024).
+
+Both SL2PV0 and SL2PV1 rely on land cover maps to mask water and, for SL2PV1, choose an appropriate regression solution.  Default land cover consists of the North American Land Cover 2015 and 2020 (30m) from the North American Land Cover Monitoring System and the Dynamic Land Cover Map for 2015 (100m) from Copernicus Global Land Service outside North America.
 
 LEAF is open source software originally released under the Government of Canada's [[Open Government License| https://open.canada.ca/en/open-government-licence-canada]]
 
