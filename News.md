@@ -1,3 +1,5 @@
+* September 1, 2025.  The option to output results directly to the client has been removed and replaced by output as CSV files to Google Server side storage as the GEE Client-Server interface was not stable.
+  
 * January 1, 2024:  LEAF is transitioning to production.  We have repackaged both javascript and python code in modules and use the same GEE asset links as the CCRS LEAF Production tool that is used for large area composite products (https://github.com/fqqlsun/LEAF_production).
 
 * December 1, 2023: Validation of LEAF toolbox implementation of SL2P is completed for North American forests.  Users are advised to apply bias corrections published here https://www.sciencedirect.com/science/article/abs/pii/S0034425723001517 until SL2P-CCRS is validated.
